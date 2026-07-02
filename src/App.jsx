@@ -69,6 +69,7 @@ function App() {
       <ProcessScene />
       <InvestmentScene />
       <FinalCTA />
+      <MobileWhatsAppButton />
     </main>
   );
 }
@@ -86,8 +87,12 @@ function Navbar() {
         </a>
 
         <nav className="hidden items-center gap-8 text-sm text-[#12372F]/65 md:flex">
-          <a href="#proyectos" className="hover:text-[#12372F]">Proyectos</a>
-          <a href="#proceso" className="hover:text-[#12372F]">Proceso</a>
+          <a href="#proyectos" className="hover:text-[#12372F]">
+            Proyectos
+          </a>
+          <a href="#proceso" className="hover:text-[#12372F]">
+            Proceso
+          </a>
           <a
             href={WHATSAPP_LINK}
             target="_blank"
@@ -563,6 +568,19 @@ function FinalCTA() {
         </a>
       </div>
     </section>
+  );
+}
+
+function MobileWhatsAppButton() {
+  return (
+    <a
+      href={WHATSAPP_LINK}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="fixed bottom-5 left-5 right-5 z-50 flex justify-center rounded-full bg-[#12372F] px-6 py-4 text-sm font-black uppercase tracking-[0.14em] text-[#F5F0E8] shadow-2xl shadow-[#12372F]/30 md:hidden"
+    >
+      Hablemos por WhatsApp
+    </a>
   );
 }
 
