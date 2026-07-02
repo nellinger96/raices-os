@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+:root {
+  background: #f5f0e8;
+  color: #12372f;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, rgba(30, 90, 72, 0.12), transparent 34%),
+    radial-gradient(circle at top right, rgba(184, 138, 46, 0.14), transparent 28%),
+    linear-gradient(180deg, #f5f0e8 0%, #fffaf0 48%, #f5f0e8 100%);
+}
+
+::selection {
+  background: #12372f;
+  color: #f5f0e8;
+}
